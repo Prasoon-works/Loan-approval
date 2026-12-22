@@ -1,27 +1,24 @@
-﻿# Data
+# Data
 data/
 !data/.gitkeep
+!data/sample_applicants.csv
 
-# Models (allow small inference artifacts only)
-models/*
+# Models
+models/
 !models/.gitkeep
-!models/preprocessor.pkl
-!models/calibrated_classifier.pkl
-!models/threshold.json
 
 # Python
 __pycache__/
 *.pyc
 .env
 .pytest_cache/
-venv/
 
 # Jupyter
 .ipynb_checkpoints/
 
 # Misc
+test_payslip.pdf
+make_payslip.py
 *.npy
 *.pkl
 *.csv
-test_payslip.pdf
-make_payslip.py
