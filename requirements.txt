@@ -26,4 +26,5 @@ requests
 # Testing & DevOps
 pytest
 pytest-asyncio
-httpxpypdf
+httpx
+pypdf
