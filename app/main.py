@@ -1,4 +1,5 @@
-﻿import streamlit as st
+﻿import os
+import streamlit as st
 import pandas as pd
 import requests
 import math
@@ -6,8 +7,10 @@ import numpy as np
 import joblib
 from pathlib import Path
 
-API_URL = "http://localhost:8000/predict"
-DOC_URL = "http://localhost:8000/predict-from-document"
+API_BASE = os.getenv("API_URL", "https://loan-risk-qcg2.onrender.com").rstrip("/")
+API_URL = API_BASE + "/predict"
+DOC_URL = API_BASE + "/predict-from-document"
+
 MODELS_DIR = Path(__file__).resolve().parent.parent / "models"
 DATA_PATH = Path(__file__).resolve().parent.parent / "data" / "raw" / "application_train.csv"
 
@@ -18,6 +21,8 @@ st.caption("Calibrated XGBoost + cost-optimized threshold (FN=5, FP=1) + SHAP ex
 
 @st.cache_data
 def load_sample():
+    if not DATA_PATH.exists():
+        return None
     df = pd.read_csv(DATA_PATH, nrows=5000)
     return df.drop(columns=["TARGET", "SK_ID_CURR"])
 
@@ -91,8 +96,14 @@ with st.sidebar:
 
     if st.button("🎲 Pick random applicant"):
         df = load_sample()
-        row = df.sample(1).iloc[0].to_dict()
-        st.session_state["applicant"] = row
+        if df is None:
+            st.warning(
+                "Sample dataset not bundled in this cloud deployment. "
+                "Use the manual form or upload a payslip PDF instead."
+            )
+        else:
+            row = df.sample(1).iloc[0].to_dict()
+            st.session_state["applicant"] = row
 
     if "applicant" in st.session_state:
         st.write("**Selected applicant summary:**")
@@ -113,7 +124,7 @@ with st.sidebar:
         with st.spinner("Parsing document & scoring..."):
             files = {"file": (uploaded.name, uploaded.getvalue(), "application/pdf")}
             try:
-                r = requests.post(DOC_URL, files=files, timeout=30)
+                r = requests.post(DOC_URL, files=files, timeout=60)
                 if r.status_code == 200:
                     data = r.json()
                     st.success("Fields extracted:")
@@ -122,7 +133,7 @@ with st.sidebar:
                 else:
                     st.error(f"API Error {r.status_code}: {r.text}")
             except requests.exceptions.RequestException as e:
-                st.error(f"Connection error — is the API running? {e}")
+                st.error(f"Connection error — is the API awake? {e}")
 
     st.divider()
 
@@ -151,14 +162,14 @@ with st.sidebar:
         }
         with st.spinner("Scoring..."):
             try:
-                r = requests.post(API_URL, json={"features": features}, timeout=30)
+                r = requests.post(API_URL, json={"features": features}, timeout=60)
                 if r.status_code == 200:
                     st.session_state["manual_result"] = r.json()
                     st.session_state["manual_features"] = features
                 else:
                     st.error(f"API Error {r.status_code}: {r.text}")
             except requests.exceptions.RequestException as e:
-                st.error(f"Connection error — is the API running? {e}")
+                st.error(f"Connection error — is the API awake? {e}")
 
 
 # ---------------- Main area ----------------
@@ -167,14 +178,14 @@ if "applicant" in st.session_state:
         with st.spinner("Scoring..."):
             payload = {"features": clean_payload(st.session_state["applicant"])}
             try:
-                r = requests.post(API_URL, json=payload, timeout=30)
+                r = requests.post(API_URL, json=payload, timeout=60)
                 if r.status_code == 200:
                     st.subheader("Random applicant result")
                     show_result(r.json(), features_for_shap=st.session_state["applicant"])
                 else:
                     st.error(f"API Error {r.status_code}: {r.text}")
             except requests.exceptions.RequestException as e:
-                st.error(f"Connection error — is the API running? {e}")
+                st.error(f"Connection error — is the API awake? {e}")
 else:
     st.info("Use the sidebar to pick a random applicant, upload a payslip PDF, or enter an applicant manually.")
 
