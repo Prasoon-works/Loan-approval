@@ -36,7 +36,7 @@ Trained on 307,511 applications (120 features, ~8.07% default rate).
 
 | Model | Val ROC-AUC | Val PR-AUC | Notes |
 |---|---|---|---|
-| Logistic Regression | 0.7113 | 0.1775 | Baseline, class_weight=balanced |
+| Logistic Regression | 0.7454 | 0.2226 | Baseline, class_weight=balanced |
 | XGBoost (raw) | 0.7552 | 0.2442 | scale_pos_weight, 200 trees |
 | XGBoost (calibrated) | 0.7552 | 0.2442 | Platt scaling on val set |
 
