@@ -11,8 +11,13 @@ API_BASE = os.getenv("API_URL", "https://loan-risk-qcg2.onrender.com").rstrip("/
 API_URL = API_BASE + "/predict"
 DOC_URL = API_BASE + "/predict-from-document"
 
-MODELS_DIR = Path(__file__).resolve().parent.parent / "models"
-DATA_PATH = Path(__file__).resolve().parent.parent / "data" / "raw" / "application_train.csv"
+BASE_DIR = Path(__file__).resolve().parent.parent
+MODELS_DIR = BASE_DIR / "models"
+
+DATA_CANDIDATES = [
+    BASE_DIR / "data" / "sample_applicants.csv",
+    BASE_DIR / "data" / "raw" / "application_train.csv",
+]
 
 st.set_page_config(page_title="Loan Risk Scorer", layout="wide")
 st.title("🏦 Loan Approval Risk System")
@@ -21,10 +26,15 @@ st.caption("Calibrated XGBoost + cost-optimized threshold (FN=5, FP=1) + SHAP ex
 
 @st.cache_data
 def load_sample():
-    if not DATA_PATH.exists():
-        return None
-    df = pd.read_csv(DATA_PATH, nrows=5000)
-    return df.drop(columns=["TARGET", "SK_ID_CURR"])
+    for path in DATA_CANDIDATES:
+        if path.exists():
+            try:
+                df = pd.read_csv(path, nrows=2000)
+                drop_cols = [c for c in ["TARGET", "SK_ID_CURR"] if c in df.columns]
+                return df.drop(columns=drop_cols)
+            except Exception:
+                continue
+    return None
 
 
 @st.cache_resource
@@ -97,9 +107,9 @@ with st.sidebar:
     if st.button("🎲 Pick random applicant"):
         df = load_sample()
         if df is None:
-            st.warning(
-                "Sample dataset not bundled in this cloud deployment. "
-                "Use the manual form or upload a payslip PDF instead."
+            st.error(
+                f"Sample CSV not found. Checked: {[str(p) for p in DATA_CANDIDATES]}. "
+                "Make sure data/sample_applicants.csv is committed to GitHub."
             )
         else:
             row = df.sample(1).iloc[0].to_dict()
