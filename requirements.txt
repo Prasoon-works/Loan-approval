@@ -1,0 +1,29 @@
+# Data & ML
+pandas
+numpy
+scikit-learn
+xgboost
+lightgbm
+imbalanced-learn
+shap
+matplotlib
+seaborn
+jupyter
+
+# API & Database
+fastapi
+uvicorn
+pydantic
+sqlalchemy
+pymysql
+python-dotenv
+python-multipart
+
+# Frontend
+streamlit
+requests
+
+# Testing & DevOps
+pytest
+pytest-asyncio
+httpxpypdf
