@@ -187,3 +187,4 @@ Terminal 2 - Streamlit:
 | Documents | pypdf |
 | Testing & CI | pytest, GitHub Actions |
 | Ops | Docker, Docker Compose |
+
