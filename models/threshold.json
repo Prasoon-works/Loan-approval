@@ -1,0 +1,8 @@
+{
+  "cost_optimal_threshold": 0.16,
+  "cost_fn": 5,
+  "cost_fp": 1,
+  "test_cost": 20686.0,
+  "test_roc_auc": 0.7587021848827747,
+  "test_pr_auc": 0.2474520446109275
+}

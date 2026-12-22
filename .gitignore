@@ -2,9 +2,12 @@
 data/
 !data/.gitkeep
 
-# Models
-models/
+# Models (allow small inference artifacts only)
+models/*
 !models/.gitkeep
+!models/preprocessor.pkl
+!models/calibrated_classifier.pkl
+!models/threshold.json
 
 # Python
 __pycache__/
