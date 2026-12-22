@@ -137,16 +137,16 @@ with st.sidebar:
 
     st.divider()
 
-    # ---- Manual applicant form (realistic Home Credit ranges) ----
+    # ---- Manual applicant form (expanded ranges) ----
     st.header("🧑‍💼 Manual applicant")
     income = st.number_input(
-        "Annual Income", min_value=10000, max_value=10000000, value=150000, step=10000
+        "Annual Income", min_value=0, max_value=1000000000, value=150000, step=10000
     )
     credit = st.number_input(
-        "Loan Amount", min_value=10000, max_value=5000000, value=500000, step=10000
+        "Loan Amount", min_value=0, max_value=1000000000, value=500000, step=10000
     )
-    age = st.number_input("Age (years)", min_value=18, max_value=70, value=35)
-    employed_years = st.number_input("Years Employed", min_value=0, max_value=40, value=5)
+    age = st.number_input("Age (years)", min_value=18, max_value=80, value=35)
+    employed_years = st.number_input("Years Employed", min_value=0, max_value=50, value=5)
     education = st.selectbox(
         "Education",
         ["Higher education", "Secondary / secondary special", "Incomplete higher", "Lower secondary"],
