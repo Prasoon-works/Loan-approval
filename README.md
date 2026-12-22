@@ -4,7 +4,16 @@ An end-to-end credit-risk scoring system with no data leakage, calibrated probab
 
 > **Disclaimer:** This is a learning/portfolio project built on the public Home Credit Default Risk dataset. It is **not** a real lending system and must never be used for actual credit decisions.
 
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
 ---
+
 
 ## What Makes This Project Stand Out
 
@@ -15,14 +24,41 @@ An end-to-end credit-risk scoring system with no data leakage, calibrated probab
 5. **Document + Partial Application Support** - Upload a text-based payslip PDF or enter only 5 fields manually. Missing features are aligned to the 120 training columns and imputed, plus a hard DTI > 20 rule auto-rejects extreme applications.
 6. **Production Packaging** - FastAPI backend, Streamlit frontend, Dockerfile, docker-compose, pytest suite, GitHub Actions CI, Fairness Audit, and Model Card.
 
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
 ---
+
 
 ## Results (Home Credit Default Risk)
 
 Trained on 307,511 applications (120 features, ~8.07% default rate).
 
 | Metric | Value |
-|---|---|
+|## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+|## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+|
 | Validation ROC-AUC | **0.7552** |
 | Test ROC-AUC | **0.7587** |
 | Test PR-AUC | **0.2475** |
@@ -35,41 +71,1085 @@ Trained on 307,511 applications (120 features, ~8.07% default rate).
 ### Model Comparison
 
 | Model | Val ROC-AUC | Val PR-AUC | Notes |
-|---|---|---|---|
+|## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+|## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+|## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+|## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+|
 | Logistic Regression | 0.7454 | 0.2226 | Baseline, class_weight=balanced |
 | XGBoost (raw) | 0.7552 | 0.2442 | scale_pos_weight, 200 trees |
 | XGBoost (calibrated) | 0.7552 | 0.2442 | Platt scaling on val set |
 
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
 ---
+
 
 ## Architecture
 
-    +---------------------------------------------------------+
+    +## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
++
     |  Streamlit UI (app/main.py)                             |
     |  - Random real applicant (sample from dataset)          |
     |  - Manual applicant form (5 core fields)                |
     |  - Upload payslip PDF -> regex extraction               |
     |  - SHAP top-8 explanation bar chart per decision        |
-    +---------------------------+-----------------------------+
+    +## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
++## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+--+
                                 | HTTP (JSON / multipart)
-    +---------------------------v-----------------------------+
+    +## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+v## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+--+
     |  FastAPI Backend (api/main.py)                          |
     |  - POST /predict               (JSON features)          |
     |  - POST /predict-from-document (PDF upload)             |
     |  - GET  /health                                         |
     |  - Hard rule: DTI > 20x income -> auto REJECT           |
-    +---------------------------+-----------------------------+
+    +## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
++## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+--+
                                 |
-    +---------------------------v-----------------------------+
+    +## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+v## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+--+
     |  ML Core                                                |
     |  - Preprocessing: median/constant impute, scale, OHE   |
     |  - XGBoost classifier (scale_pos_weight)                |
     |  - Platt calibration (FrozenEstimator, val set)         |
     |  - Cost-optimal threshold 0.160 (5*FN + 1*FP)           |
     |  - SHAP TreeExplainer                                   |
-    +---------------------------------------------------------+
+    +## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
 
 ---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
++
+
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+
 
 ## Project Structure
 
@@ -99,7 +1179,16 @@ Trained on 307,511 applications (120 features, ~8.07% default rate).
     |-- requirements.txt
     -- README.md
 
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
 ---
+
 
 ## Quick Start
 
@@ -109,8 +1198,8 @@ Trained on 307,511 applications (120 features, ~8.07% default rate).
 
 ### 1. Clone & Set Up Environment
 
-    git clone https://github.com/<your-username>/<your-repo>.git
-    cd <your-repo>
+    git clone https://github.com/Prasoon-works/Loan-approval.git
+    cd Loan-approval
     python -m venv venv
     .\venv\Scripts\Activate.ps1
     pip install -r requirements.txt
@@ -149,7 +1238,16 @@ Terminal 2 - Streamlit:
 
     docker compose up --build
 
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
 ---
+
 
 ## Key Modeling Decisions
 
@@ -161,7 +1259,16 @@ Terminal 2 - Streamlit:
 6. **Partial inputs** - Incoming features are aligned to the 120 training columns; missing ones become NaN and are imputed. Hard DTI > 20 rule guards against extreme inputs.
 7. **Explainability** - shap.TreeExplainer produces per-applicant top feature contributions.
 
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
 ---
+
 
 ## Limitations & Honest Disclaimer
 
@@ -174,12 +1281,39 @@ Terminal 2 - Streamlit:
 - **Fairness** - Basic audit provided; gaps must be investigated before real use.
 - **Docker** - Requires Docker Desktop installed locally.
 
+## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
 ---
+
 
 ## Tech Stack
 
 | Layer | Tools |
-|---|---|
+|## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+|## Live Demo
+
+- **Streamlit UI:** https://loan-approval-main-app.streamlit.app/
+- **API Swagger Docs:** https://loan-risk-qcg2.onrender.com/docs
+- **API Health:** https://loan-risk-qcg2.onrender.com/health
+
+> Note: The free-tier Render API sleeps after ~15 minutes of inactivity; the first request may take ~30 seconds to wake up.
+
+---
+|
 | ML | XGBoost, scikit-learn, SHAP, pandas, numpy |
 | Calibration | CalibratedClassifierCV + FrozenEstimator |
 | API | FastAPI, Uvicorn, Pydantic |
@@ -187,4 +1321,6 @@ Terminal 2 - Streamlit:
 | Documents | pypdf |
 | Testing & CI | pytest, GitHub Actions |
 | Ops | Docker, Docker Compose |
+
+
 
